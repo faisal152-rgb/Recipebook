@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="SmartRecipe favicon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1CA366"/>
+      <stop offset="100%" stop-color="#198754"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#0b3b26" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#g)"/>
+  <!-- Chef hat icon -->
+  <g transform="translate(0,1)" filter="url(#s)">
+    <path fill="#ffffff" d="M18 30c-2.8-1.6-4.5-4.5-4.5-7.6 0-5.1 4.4-9.2 9.8-9.2 2.2 0 4.3.7 6 2 1.7-1.3 3.8-2 6-2 5.4 0 9.8 4.1 9.8 9.2 0 3.1-1.7 6-4.5 7.6H18z"/>
+    <rect x="14" y="32" width="36" height="10" rx="5" fill="#ffffff"/>
+    <rect x="20" y="35" width="6" height="2" rx="1" fill="#e8f5ef"/>
+    <rect x="28" y="35" width="6" height="2" rx="1" fill="#e8f5ef"/>
+    <rect x="36" y="35" width="6" height="2" rx="1" fill="#e8f5ef"/>
+  </g>
+</svg>

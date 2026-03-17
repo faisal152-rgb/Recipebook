@@ -1,0 +1,23 @@
+/* Favorites advanced styles */
+.fav-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.75rem 1rem; }
+.search { display: flex; align-items: center; gap: 0.5rem; flex: 1; }
+.input-like { width: 100%; border: none; background: transparent; outline: none; font-size: 0.95rem; }
+.filters { display: flex; align-items: center; gap: 0.5rem; }
+.select-like { display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid var(--border); padding: 0.4rem 0.6rem; border-radius: var(--radius); background: #fff; }
+.select-like select { border: none; background: transparent; outline: none; }
+
+.fav-card { cursor: pointer; height: 100%; display: flex; flex-direction: column; }
+.media { position: relative; }
+.media img { width: 100%; height: 180px; object-fit: cover; display: block; }
+.fav { position: absolute; top: 10px; right: 10px; background: #fff; border: 1px solid var(--border); border-radius: 999px; padding: 6px; display: flex; }
+.likes { position: absolute; bottom: 10px; left: 10px; background: rgba(0,0,0,0.75); color: #fff; padding: 2px 8px; border-radius: 999px; font-size: 0.75rem; display: inline-flex; align-items: center; gap: 4px; }
+
+.title { font-size: 1.05rem; line-height: 1.3; }
+.desc { font-size: 0.9rem; color: var(--text-muted); }
+.meta-row { display: flex; justify-content: space-between; color: var(--text-muted); font-size: 0.9rem; }
+.meta { display: inline-flex; align-items: center; gap: 0.25rem; }
+
+@media (max-width: 768px) {
+  .fav-toolbar { flex-direction: column; align-items: stretch; }
+  .filters { justify-content: space-between; }
+}
